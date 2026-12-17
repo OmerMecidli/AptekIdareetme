@@ -5,6 +5,8 @@ namespace AptekIdareetme
 {
     partial class Form1
     {
+        private System.ComponentModel.IContainer components = null;
+
         private Panel panelHeader;
         private Label lblBasliq;
         private Label lblAltBasliq;
